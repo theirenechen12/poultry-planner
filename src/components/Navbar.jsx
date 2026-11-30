@@ -57,6 +57,10 @@ export default function Navbar() {
           <SubNavLink to="/networks/hinglee">
             Hinglee Farm Market
           </SubNavLink>
+
+          <SubNavLink to="networks/p2000kline">
+            P2000 K Line Farms (coming soon)
+          </SubNavLink>
         </SubMenu>
       </Dropdown>
 

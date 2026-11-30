@@ -12,6 +12,7 @@ import Imperial from "./pages/imperial.jsx";
 import Vikon from "./pages/vikon.jsx";
 import Dakao from "./pages/dakao.jsx";
 import Baladi from "./pages/baladi.jsx";
+import P2000KLine from "./pages/p2000kline.jsx";
 
 export default function App() {
   return (
@@ -30,6 +31,7 @@ export default function App() {
         <Route path="/networks/vikon" element={<Vikon />} />
         <Route path="/networks/dakao" element={<Dakao />} />
         <Route path="/networks/baladi" element={<Baladi />} />
+        <Route path="/networks/p2000kline" element={<P2000KLine />} />
         <Route path="/about" element={<About />} />
       </Routes>
     </Router>
