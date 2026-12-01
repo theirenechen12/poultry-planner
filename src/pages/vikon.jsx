@@ -1,3 +1,4 @@
+import calfreshvikon from "../assets/calfreshvikon.jpg";
 import calpoultry from "../assets/calpoultry.jpg";
 
 import { useState } from "react";
@@ -9,12 +10,24 @@ const stores = [
     address: "8932 E Garvey Ave, Rosemead, CA 91770",
     phone: "(626) 288-1398",
     description: [
-    "Operating since 1991 and USDA-approved since 1993 and also known as Chinese American Live Poultry, Dana and Quan Phu have dedicated themselves around raising Vikon chickens, where they are bred in free range farms with no added hormones or antibiotics and are slower grown compared to the commerical Cornish cross. The shop sells Buddhist-style chickens and previously faced risk of closures due to odor complaints. The Phus have filed a lawsuit against these complaints citing discrimination and have since worked to minimize odor complaints and allow the store to remain in operation since.",
-    "This store sells varieties of birds, ranging from chickens to ducks to Muscovies to guineas to pheasants to quails to squab to chukar. It also sells chicken parts and contains a mini grocery shop which sells joss paper and other prayer related items. The birds are sold live, this shop has been known for decades for selling these poultry live, then slaughtering and processing them while you wait, preserving freshness as the bag is handed warm rather than cool to you minutes after slaughter."
+    "Operating since 1991 and also known as Chinese American Live Poultry, Dana and Quan Phu have dedicated themselves around raising Vikon chickens, where they are bred in free range farms with no added hormones or antibiotics and are slower grown compared to the commerical Cornish cross. The shop sells Buddhist-style chickens and previously faced risk of closures due to odor complaints. The Phus have filed a lawsuit against these complaints citing discrimination and have since worked to minimize odor complaints and allow the store to remain in operation since.",
+    "This store sells varieties of birds, ranging from chickens to quails. It also sells chicken parts and contains a mini grocery shop which sells joss paper and other prayer related items. The birds are sold live, this shop has been known for decades for selling these poultry live, then slaughtering and processing them while you wait, preserving freshness as the bag is handed warm rather than cool to you minutes after slaughter. They were previously known for the Vikon chicken, which the store is named after. It is unknown whether they sell it anymore. Their Vikon chickens are wholesale in Azusa. Unknown whether the Azusa plant is still operational. Their Brown chickens are rumored to come from Cebe Farms, the longtime live poultry supplier for Heritage chickens.",
     ],    
     image: calpoultry,
     alt: "Front entrance of CAL Poultry Vikon"
-  }
+  },
+  {
+    id: "calfreshvikon",
+    name: "CAL Fresh Vikon",
+    address: "789 N Loren Ave, Azusa, CA 91702 (CLOSED)",
+    phone: "(626) 815-9793",
+    description: [
+    "USDA-approved since 1993 Dana and Quan Phu have dedicated themselves around raising Vikon chickens, where they are bred in free range farms with no added hormones or antibiotics and are slower grown compared to the commerical Cornish cross.",
+    "This facility is not open to the public and is a wholesale only location that processes exclusively Vikon chickens. They ship out of state and have wholesale to Asian grocery stores. It is rumored they are no longer in operation."
+    ],    
+    image: calfreshvikon,
+    alt: "Front entrance of CAL Fresh Vikon"
+  },
 ];
 
 //to add more stores add more imports and more elements to array
